@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 Feliz Cumpleaños Nao 🎉</title>
+
+    <link rel="stylesheet" href="NAO.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<video autoplay muted loop playsinline id="bg-video">
+    <source src="mi.mp4" type="video/mp4">
+</video>
+
+<audio id="musica" autoplay loop>
+    <source src="favorite.mp3" type="audio/mpeg">
+</audio>
+<div id="hearts"></div>
+
+<div class="container">
+
+    <!-- Pantalla 1 -->
+    <section id="inicio" class="screen active">
+
+        <h1>Happy Birthday</h1>
+
+        <div class="envelope rustic" onclick="abrirSobre()">
+
+    <div class="envelope-back"></div>
+
+    <div class="flap"></div>
+
+    <div class="wax-seal">❤</div>
+
+    <div class="letter">
+        <h3>Para Nao</h3>
+    </div>
+
+</div>
+
+
+    </section>
+
+
+    <!-- Menú -->
+
+    <section id="menu" class="screen">
+
+        <h1>Estos regalos son para ti</h1>
+
+        <div class="cards">
+
+            <div class="card" onclick="mostrar('carta')">
+
+
+                <h3>Carta</h3>
+
+            </div>
+
+            <div class="card" onclick="mostrar('flores')">
+
+
+                <h3>Flores</h3>
+
+            </div>
+
+            <div class="card" onclick="mostrar('pastel')">
+
+                <h3>Pastel</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Carta -->
+
+    <section id="carta" class="screen">
+
+       <div class="box">
+
+    <h2>Para Nao</h2>
+
+    <div class="galeria">
+        <img src="uno.jpeg">
+        <img src="dos.jpeg">
+        <img src="tres.jpeg">
+        <img src="cuatro.jpeg">
+    </div>
+
+    <div class="texto-scroll">
+        <p id="textoCarta"></p>
+    </div>
+
+    <button onclick="volver()">Volver</button>
+
+</div>
+
+    </section>
+
+
+    <!-- Flores -->
+
+    <section id="flores" class="screen">
+
+        <div class="box">
+
+            <h2>Para la persona más especial </h2>
+
+           <img src="https://images.unsplash.com/photo-1470509037663-253afd7f0f51?w=600" class="flor">
+
+            <p>
+
+                Así como los girasoles siempre buscan la luz,
+
+                deseo que tu vida siempre esté llena de felicidad,
+
+                sueños cumplidos y personas que te quieran mucho.
+				Ademas de que se que es una de las flores que mas te gustan.
+
+            </p>
+
+            <button onclick="volver()">Volver</button>
+
+        </div>
+
+    </section>
+
+
+  <!-- Pastel -->
+<section id="pastel" class="screen">
+
+    <div class="box">
+
+        <h2>🎂 Feliz Cumpleaños 🎂</h2>
+
+        <div class="cake">
+
+    <div class="vela"></div>
+
+    <span class="sprinkle s1"></span>
+    <span class="sprinkle s2"></span>
+    <span class="sprinkle s3"></span>
+    <span class="sprinkle s4"></span>
+    <span class="sprinkle s5"></span>
+
+</div>
+        <h3>🎵 Esta canción me recuerda a ti ❤️</h3>
+
+        <iframe
+    style="border-radius:12px"
+    src="https://open.spotify.com/intl-es/track/7HdimD8zmBiFmz5XfRIKIj?si=3fec4608941a4fd2"
+    width="100%"
+    height="152"
+    frameborder="0"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+</iframe>
+        <button onclick="volver()">Volver</button>
+
+    </div>
+
+</section>
+
+</div>
+
+<script src="nao.js"></script>
+
+</body>
+</html>
